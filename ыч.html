@@ -1,0 +1,123 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мой сайт</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f2f2f2;
+            color: #333;
+        }
+
+        /* Шапка сайта */
+        header {
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 30px;
+        }
+
+        /* Панель вкладок */
+        nav {
+            background: #222;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        nav button {
+            background: none;
+            color: white;
+            border: none;
+            padding: 16px 25px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        nav button:hover,
+        nav button.active {
+            background: #555;
+        }
+
+        /* Основная часть */
+        main {
+            max-width: 1000px;
+            margin: 30px auto;
+            padding: 20px;
+        }
+
+        .page {
+            display: none;
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            min-height: 350px;
+        }
+
+        .page.active {
+            display: block;
+        }
+
+        /* Место для картинок */
+        .gallery {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .gallery img {
+            width: 220px;
+            height: 170px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        .placeholder {
+            width: 220px;
+            height: 170px;
+            background: #ddd;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border-radius: 10px;
+            color: #666;
+        }
+
+        footer {
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Мой сайт</h1>
+        <p>Добро пожаловать на мой сайт!</p>
+    </header>
+
+    <nav>
+        <button class="active" onclick="openPage('home', this)">
+            Главная
+        </button>
+
+        <button onclick="openPage('gallery', this)">
+            Галерея
+        </button>
+
+        <button onclick="openPage('about', this)">
+            О нас
+        </button>
